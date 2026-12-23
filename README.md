@@ -29,3 +29,12 @@ Create the PostgreSQL user and database named in settings.ini.
 - A row failing several rules gets the first reason: quantity, rebate, territory.
 - Price bands for Immunology and Neurology are assumed.
 - tracemalloc reports traced Python memory, not total process memory.
+
+## Memory-Safe Processing Features
+
+- Generator-based CSV chunk streaming.
+- Configurable chunk size of 10,000 rows.
+- Memory monitoring using tracemalloc.
+- Execution-time tracking using time.perf_counter().
+- Invalid record quarantine and validation.
+- Territory-wise and drug-wise sales aggregation.
